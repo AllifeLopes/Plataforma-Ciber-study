@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CyberLab Academy — plataforma de estudos de Tecnologia da Informação e cibersegurança.">
+  <title>CyberLab Academy | Aprenda. Investigue. Proteja.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-view="dashboard" aria-label="CyberLab Academy início">
+        <span class="brand-mark"><i data-lucide="shield-check"></i></span>
+        <span><strong>CyberLab</strong><small>ACADEMY</small></span>
+      </a>
+      <div class="side-label">ESPAÇO DE APRENDIZAGEM</div>
+      <nav class="nav-list">
+        <button class="nav-item active" data-view="dashboard"><i data-lucide="layout-dashboard"></i><span>Visão geral</span></button>
+        <button class="nav-item" data-view="library"><i data-lucide="library"></i><span>Biblioteca</span><span class="nav-count">09</span></button>
+        <button class="nav-item" data-view="malware"><i data-lucide="bug"></i><span>Enciclopédia de malware</span></button>
+        <button class="nav-item" data-view="quiz"><i data-lucide="clipboard-check"></i><span>Questionários</span></button>
+        <button class="nav-item" data-view="labs"><i data-lucide="flask-conical"></i><span>Laboratórios</span><span class="nav-dot"></span></button>
+        <button class="nav-item" data-view="progress"><i data-lucide="chart-no-axes-combined"></i><span>Meu desempenho</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="side-label">SEU ESPAÇO</div>
+        <button class="nav-item" data-view="notes"><i data-lucide="notebook-pen"></i><span>Minhas anotações</span></button>
+        <button class="nav-item" data-view="settings"><i data-lucide="settings-2"></i><span>Preferências</span></button>
+        <div class="sidebar-card">
+          <div class="sidebar-card-icon"><i data-lucide="target"></i></div>
+          <strong>Continue evoluindo</strong>
+          <p>Pequenos avanços todos os dias constroem grandes conhecimentos.</p>
+          <button class="text-button" data-view="library">Explorar aulas <i data-lucide="arrow-up-right"></i></button>
+        </div>
+        <div class="profile-mini">
+          <div class="avatar">CL</div>
+          <div><strong id="sideUser">Estudante</strong><small>Minha jornada</small></div>
+          <button class="icon-button small" data-view="settings" aria-label="Configurações"><i data-lucide="ellipsis"></i></button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menuToggle" aria-label="Abrir menu"><i data-lucide="menu"></i></button>
+        <div class="breadcrumb"><span>CyberLab</span><i data-lucide="chevron-right"></i><strong id="crumbCurrent">Visão geral</strong></div>
+        <div class="top-actions">
+          <div class="status-pill"><span></span> AMBIENTE DE ESTUDO</div>
+          <button class="icon-button" id="themeToggle" title="Alternar tema"><i data-lucide="sun-moon"></i></button>
+          <button class="user-chip" data-view="settings"><span class="avatar tiny">CL</span><span id="topUser">Estudante</span><i data-lucide="chevron-down"></i></button>
+        </div>
+      </header>
+      <div class="content-wrap" id="content">
+        <!-- Conteúdo renderizado pelo JavaScript -->
+      </div>
+      <footer class="footer"><span>CYBERLAB ACADEMY</span><span>Aprenda com responsabilidade. Pratique com segurança.</span><span>v1.0.0</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/portal.js"></script>
+</body>
+</html>
